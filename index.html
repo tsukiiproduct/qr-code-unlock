@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+h<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -124,7 +124,7 @@
 <div class="success-screen" id="successScreen">
   <div class="success-icon">&#9989;</div>
   <div class="success-title">Access Granted</div>
-  <div class="success-message">Check in XYZ location</div>
+  <div class="success-message">Cheers to the union of Qamar & Sara!!!</div>
 </div>
 <script>
   const SECRET = "24819";
@@ -151,7 +151,7 @@
   });
   inputs[0].focus();
   function checkCode() {
-    const code = Array.from(inputs).map(i => i.value).join('');
+    const code = Array.from(inputs).mhap(i => i.value).join('');
     const err = document.getElementById('error');
     if (code.length < 5) { err.textContent = 'Please enter all 5 digits.'; return; }
     if (code === SECRET) {
