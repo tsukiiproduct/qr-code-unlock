@@ -151,7 +151,7 @@
   });
   inputs[0].focus();
   function checkCode() {
-    const code = Array.from(inputs).mhap(i => i.value).join('');
+    const code = Array.from(inputs).map(i => i.value).join('');
     const err = document.getElementById('error');
     if (code.length < 5) { err.textContent = 'Please enter all 5 digits.'; return; }
     if (code === SECRET) {
